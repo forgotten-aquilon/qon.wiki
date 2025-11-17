@@ -1,4 +1,5 @@
 * [[Home]]
+* [[How to use|How-to-use]]
 * [[Core classes|Core-classes~]]
   * [[QMachine|Core-classes~-QMachine]]
   * [[DefaultSolver|Core-classes~-DefaultSolver]]
