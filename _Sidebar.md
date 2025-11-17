@@ -1,3 +1,3 @@
-* [[Core-classes|Core-classes~]]
-  * [[-QMachine|Core-classes~-QMachine]]
 * [[Home]]
+* [[Core classes|Core-classes~]]
+  * [[QMachine|Core-classes~-QMachine]]
