@@ -1,3 +1,8 @@
 * [[Home]]
 * [[Core classes|Core-classes~]]
   * [[QMachine|Core-classes~-QMachine]]
+  * [[DefaultSolver|Core-classes~-DefaultSolver]]
+  * [[MachineState|Core-classes~-MachineState]]
+  * [[QVariable|Core-classes~-QVariable]]
+* [[Behind the Scenes|Behind-the-Scenes~]]
+* [[Examples|Examples~]]
