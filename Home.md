@@ -1,1 +1,1 @@
-Welcome to the qon wiki!
+# [UNDER CONSTRUCTION]
